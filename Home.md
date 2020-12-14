@@ -1,3 +1,1 @@
-Welcome to the BiggerSeries wiki!
-
-// TODO 9/14/20: rest of the wiki
+BiggerSeries wiki is located at https://biggerseries.net/wiki
